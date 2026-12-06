@@ -1,0 +1,12 @@
+{
+  "name": "fsname-lite",
+  "displayName": "Feng Shui Name Finder",
+  "description": "Feng shui / Pythagorean name numerology: score names and find English, Chinese, Vietnamese, Thai or Indonesian given names that hit a target number, from pre-scored name lists",
+  "version": "0.7.0",
+  "author": { "name": "Danh" },
+  "homepage": "https://github.com/phanhngocdi/fsname",
+  "repository": "https://github.com/phanhngocdi/fsname",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["names", "baby names", "numerology", "feng shui", "vietnamese", "chinese", "thai", "indonesian"],
+  "icon": "./.claude-plugin/icon.png"
+}

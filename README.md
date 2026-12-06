@@ -9,12 +9,20 @@ Supported cultures: **English, Chinese, Vietnamese, Thai and Indonesian.**
 **Claude Code** (v2.1.275 or later)
 
 ```
-/plugin install fsname --marketplace <github-owner>/fsname
+/plugin install fsname --marketplace phanhngocdi/fsname
 ```
 
-Or in two steps: `/plugin marketplace add <github-owner>/fsname`, then `/plugin install fsname@fengshui-names`.
+Or in two steps: `/plugin marketplace add phanhngocdi/fsname`, then `/plugin install fsname@fengshui-names`.
 
 Claude Code needs Python 3 on your computer. On Windows, the plugin runs Python through PowerShell, because Git Bash can't start the Microsoft Store Python.
+
+**No Python? Use the lite edition.** `directory/fsname-lite` has the same commands (`/fsname-lite:discover` and so on) with pre-scored name lists and no scripts. It's the edition submitted to the Claude directory:
+
+```
+/plugin install fsname-lite --marketplace phanhngocdi/fsname
+```
+
+Rebuild it after changing the full lists with `python3 tools/make_lite.py . directory/fsname-lite '{"en":12000,"zh":7000,"vi":4000,"th":4500,"id":4000}'` and `python3 tools/make_lite_docs.py . directory/fsname-lite`.
 
 **claude.ai and Cowork**
 

@@ -9,6 +9,11 @@
       "name": "fsname",
       "source": "./",
       "description": "Feng shui / Pythagorean name numerology: score names and discover English, Chinese, Vietnamese, Thai or Indonesian names that hit a target number"
+    },
+    {
+      "name": "fsname-lite",
+      "source": "./directory/fsname-lite",
+      "description": "Scripts-free edition: pre-scored name lists, no Python needed"
     }
   ]
 }
