@@ -1,0 +1,14 @@
+{
+  "name": "fengshui-names",
+  "description": "Feng shui name numerology: find English, Chinese, Vietnamese, Thai and Indonesian names that hit your target number",
+  "owner": {
+    "name": "Danh"
+  },
+  "plugins": [
+    {
+      "name": "fsname",
+      "source": "./",
+      "description": "Feng shui / Pythagorean name numerology: score names and discover English, Chinese, Vietnamese, Thai or Indonesian names that hit a target number"
+    }
+  ]
+}

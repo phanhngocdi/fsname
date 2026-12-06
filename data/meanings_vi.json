@@ -1,0 +1,86 @@
+{
+  "source": "Tóm tắt viết lại theo truyền thống bói tên Việt Nam (thần số học Pythagoras); ý tưởng dựa trên ghi chép lớp học của Huỳnh Mai. / Original summaries of the traditional Vietnamese name-numerology types, inspired by class notes from Huỳnh Mai's group.",
+  "numbers": {
+    "1": {
+      "am_duong": "8 dương 2 âm",
+      "huong": "Hướng ngoại",
+      "nhom": "Lãnh đạo",
+      "en_label": "Leader (extrovert)",
+      "uu": "Có khiếu làm ăn và tố chất dẫn dắt, sẵn sàng gánh vác thay người khác. Dễ gặt hái thành công nhanh và thích mở rộng nhiều hướng.",
+      "nhuoc": "Giữ thành công lâu dài mới là thử thách. Tính nóng, nói thẳng nên dễ mất lòng người; cần người phụ tá đáng tin.",
+      "en": "A natural leader with a head for business who takes charge for others and succeeds quickly, often across many fields at once. Keeping that success is the harder part; a quick temper and blunt words can make enemies, so a trusted assistant helps."
+    },
+    "2": {
+      "am_duong": "6 âm 4 dương",
+      "huong": "Hướng nội",
+      "nhom": "Tế nhị",
+      "en_label": "Diplomat (introvert)",
+      "uu": "Mềm mỏng, khéo léo, biết cư xử, giỏi ngoại giao và hòa giải. Thành công đến chậm nhưng bền.",
+      "nhuoc": "Giàu tình cảm, hết lòng vì bạn nên dễ tổn thương và dễ bị lợi dụng. Nên thận trọng khi hùn vốn hay cho vay tiền.",
+      "en": "Gentle, tactful and diplomatic, good at smoothing things over; success comes slowly but lasts. Very warm-hearted and generous to friends, so easily hurt or used; best to be careful with partnerships and lending money."
+    },
+    "3": {
+      "am_duong": "7 dương 3 âm",
+      "huong": "Hướng ngoại",
+      "nhom": "Giao tế",
+      "en_label": "Socialiser (extrovert)",
+      "uu": "Hòa đồng, ăn nói có duyên, quen biết rộng, hợp với người lớn tuổi và người có địa vị. Thông minh, học nhanh, giữ quan hệ tốt.",
+      "nhuoc": "Thích lo chuyện lớn bên ngoài hơn việc trong nhà; đời sống nội tâm ít được chăm chút.",
+      "en": "Sociable and easy to talk to, with a wide network that often includes older or influential people; bright, quick to learn and good at keeping relationships. Tends to put outside affairs ahead of home and give less time to their inner life."
+    },
+    "4": {
+      "am_duong": "7 âm 3 dương",
+      "huong": "Hướng nội",
+      "nhom": "Kiên định",
+      "en_label": "Steadfast (introvert)",
+      "uu": "Sâu sắc, cẩn thận, chu đáo, sống thiên về nội tâm và tinh thần. Hợp với nghề cần nguyên tắc và chữ nghĩa như luật, báo chí, viết lách.",
+      "nhuoc": "Bảo thủ, rạch ròi đúng sai, khó chấp nhận thái độ nửa vời hay thay đổi thất thường.",
+      "en": "Deep, careful and thorough, with a rich inner and spiritual life; suited to principled, word-based work such as law, journalism and writing. Traditional and black-and-white about right and wrong, with little patience for people who change their minds."
+    },
+    "5": {
+      "am_duong": "6 dương 4 âm",
+      "huong": "Hướng ngoại",
+      "nhom": "Cầu tiến",
+      "en_label": "Ambitious (extrovert)",
+      "uu": "Nhiều năng lượng, có sức hút, ham học, cầu tiến và giàu ý tưởng sáng tạo.",
+      "nhuoc": "Đã muốn thì quyết đạt bằng được, nhưng mau chán, thích cái mới và dễ bỏ dở.",
+      "en": "Energetic, charming, eager to learn, ambitious and full of creative ideas. Determined to get what they want, but loves novelty and can lose interest and drop things quickly."
+    },
+    "6": {
+      "am_duong": "5 âm 5 dương",
+      "huong": "Cân bằng âm dương",
+      "nhom": "Cân bằng (hiếm, khoảng 5% người)",
+      "en_label": "Balanced (rare, ~5%)",
+      "uu": "Âm dương hài hòa: lo việc nhà lẫn việc ngoài đều tốt, giao tiếp khéo, chu đáo, nhiều bạn thân. Đa tài, làm gì cũng kỹ và muốn hoàn hảo.",
+      "nhuoc": "Cầu toàn nên khó tính. Rất thương và bảo vệ gia đình, sẵn sàng hy sinh và nhường nhịn.",
+      "en": "Yin and yang in balance, which is rare. Capable at home and in the world, an excellent and considerate communicator with many close friends; talented, careful and a perfectionist. Can be demanding; deeply devoted to family and willing to give things up for them."
+    },
+    "7": {
+      "am_duong": "7 âm 3 dương",
+      "huong": "Hướng nội",
+      "nhom": "Nội tâm",
+      "en_label": "Researcher (introvert)",
+      "uu": "Hợp với nghiên cứu, làm việc tập trung và bền bỉ, tỉ mỉ, có óc sáng tạo, sống thiên về nội tâm.",
+      "nhuoc": "Dễ ghen nhưng rất chung thủy.",
+      "en": "A focused, patient researcher type: meticulous, creative and inward-looking. Can be jealous, but deeply loyal."
+    },
+    "8": {
+      "am_duong": "8 dương 2 âm",
+      "huong": "Hướng ngoại",
+      "nhom": "Năng động",
+      "en_label": "Dynamic (extrovert)",
+      "uu": "Cởi mở, xởi lởi, nhiệt tình giúp người, cá tính mạnh và có sức hút.",
+      "nhuoc": "Thật thà quá nên khó giữ kín chuyện; nóng tính, nói thẳng nên dễ gây thù và bị điều tiếng.",
+      "en": "Open, generous and warm, quick to help others, with a strong and attractive personality. So open that secrets are hard to keep; a quick temper and blunt speech can bring enemies and gossip."
+    },
+    "9": {
+      "am_duong": "8 âm 2 dương",
+      "huong": "Hướng nội",
+      "nhom": "Tình cảm",
+      "en_label": "Emotional (introvert)",
+      "uu": "Sống bằng cảm xúc, nể người, sẵn lòng hy sinh; lãng mạn, đa cảm và có năng khiếu nghệ thuật.",
+      "nhuoc": "Dễ tổn thương; hay xét đoán theo cảm tình nên đôi khi thiên vị.",
+      "en": "Led by the heart: accommodating, self-giving, romantic and artistic. Easily hurt, and judging by feelings can make them partial at times."
+    }
+  }
+}
