@@ -1,6 +1,6 @@
 # Vietnamese boy names whose number is 7
 
-166 names, most common first where counts exist. Original script and meaning follow the name when known.
+165 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Khôi — handsome, outstanding
 Đăng Khoa — passing the exams (success)
@@ -138,7 +138,6 @@ Xuân Nam
 Chánh
 Chế
 Diệp — leaf
-Du
 Dương
 Hiếu
 Hiểu

@@ -1,6 +1,6 @@
 # Thai boy names whose number is 7
 
-302 names, most common first where counts exist. Original script and meaning follow the name when known.
+303 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Prasert ประเสริฐ — excellent, noble
 Thanawat ธนวัฒน์ — growth of wealth
@@ -304,3 +304,4 @@ Norasing นรสิงห์
 Naruedet นฤเดช
 Naisalin นัยศาลิน
 Nitiphat นิติพัชร์
+Bawonyot บวรยศ

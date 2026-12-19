@@ -1,6 +1,6 @@
 # Thai boy names whose number is 8
 
-296 names, most common first where counts exist. Original script and meaning follow the name when known.
+297 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Ya หยา
 Un อุ่น
@@ -111,7 +111,6 @@ Niphan นิพันธ์
 Barami บารมี
 Bunpha บุญพา
 Bunlop บุญลภ
-Bun-ek บุญเอก
 Ponwat ปนวัฒน์
 Paphat ปภาษณ์
 Pradut ประดุจ
@@ -298,3 +297,5 @@ Naruecha นฤชา
 Nawachat นวชาต
 Nithinan นิธินันท์
 Nirandon นิรันดร
+Boriphat บริพัฒน์
+Bawonwit บวรวิช

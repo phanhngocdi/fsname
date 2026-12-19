@@ -22,7 +22,7 @@ Claude Code needs Python 3 on your computer. On Windows, the plugin runs Python 
 /plugin install fsname-lite --marketplace phanhngocdi/fsname
 ```
 
-Rebuild it after changing the full lists with `python3 tools/make_lite.py . directory/fsname-lite '{"en":12000,"zh":7000,"vi":4000,"th":4500,"id":4000}'` and `python3 tools/make_lite_docs.py . directory/fsname-lite`.
+Rebuild it after changing the full lists with `python3 tools/make_lite.py . directory/fsname-lite '{"en":12000,"zh":7000,"vi":4000,"th":4500,"id":4000}'` and `python3 tools/make_lite_docs.py . directory/fsname-lite`. Then run `python3 tools/check_lite.py directory/fsname-lite` before pushing: it looks for the text the directory review flags (install commands, web addresses, variables, options, and names that read as shell commands or package managers) and must print `clean`.
 
 **claude.ai and Cowork**
 

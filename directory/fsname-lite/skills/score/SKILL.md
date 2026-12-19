@@ -4,7 +4,7 @@ description: Score one or more full names with the feng shui / Pythagorean name 
 argument-hint: "<full name> [more names...]"
 allowed-tools: Read, Grep, Glob
 ---
-Score these names: $ARGUMENTS
+Score the names in the request.
 
 1. Read `rules.md` in this skill's folder. It has the letter table and the reduce rule.
 2. For each name, split it into parts (surname, middle, given):

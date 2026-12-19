@@ -1,6 +1,6 @@
 # Vietnamese girl names whose number is 9
 
-149 names, most common first where counts exist. Original script and meaning follow the name when known.
+148 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Hà — river
 Khuê — noble lady, a star
@@ -101,7 +101,6 @@ Thảo Quyên
 Thảo Vân
 Thục Oanh
 Thục Uyên
-Thụy Du
 Thụy Linh
 Thụy Trâm
 Thụy Ðào

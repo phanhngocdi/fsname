@@ -3,6 +3,7 @@ from pathlib import Path
 REPO = Path(sys.argv[1]); OUT = Path(sys.argv[2])
 sys.path.insert(0, str(REPO / "scripts"))
 import fsname as F
+from check_lite import RISKY_WORDS   # Su, Du etc. read as shell commands to the directory review
 
 # letter table
 cols = []
@@ -55,9 +56,9 @@ for s in F.ID_SURNAMES: cult.setdefault(s, []).append("Indonesian")
 for s in EN: cult.setdefault(s, []).append("English")
 VI_DISPLAY = {"nguyen":"Nguyễn","tran":"Trần","le":"Lê","pham":"Phạm","hoang":"Hoàng","huynh":"Huỳnh","phan":"Phan","vu":"Vũ","vo":"Võ","dang":"Đặng","bui":"Bùi","do":"Đỗ","ho":"Hồ","ngo":"Ngô","duong":"Dương","ly":"Lý","phi":"Phi","dinh":"Đinh","doan":"Đoàn","trinh":"Trịnh","truong":"Trương","mai":"Mai","cao":"Cao","luu":"Lưu","ha":"Hà","ta":"Tạ","chau":"Châu","quach":"Quách","thai":"Thái","la":"La","kieu":"Kiều","trieu":"Triệu","tong":"Tống","luong":"Lương","lam":"Lâm","tang":"Tăng","vuong":"Vương","giang":"Giang","nghiem":"Nghiêm","khuc":"Khúc","lai":"Lại","ton":"Tôn"}
 lines = ["# Common surnames and their numbers", "",
- "Use this before working a surname out by hand. The culture column is a hint for guessing the family's culture: always confirm it with the person.", "",
+ "Use this before working a surname out by hand. The culture column is a hint for guessing the family's culture: always confirm it with the person. Some short surnames are left out on purpose; work any surname that isn't here out letter by letter with `rules.md`.", "",
  "| Surname | Number | Usually |", "|---|---|---|"]
-for s in sorted(cult):
+for s in sorted(c for c in cult if c not in RISKY_WORDS):
     disp = VI_DISPLAY.get(s, s.capitalize())
     lines.append(f"| {disp} | {F.reduce(F.raw_sum(s))} | {', '.join(cult[s])} |")
 (OUT / "skills/discover/surnames.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

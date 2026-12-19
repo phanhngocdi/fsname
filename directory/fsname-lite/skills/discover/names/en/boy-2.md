@@ -1,6 +1,6 @@
 # English boy names whose number is 2
 
-588 names, most common first where counts exist. Original script and meaning follow the name when known.
+587 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Noah — rest, comfort
 Lucas — light; from Lucania
@@ -303,7 +303,6 @@ Fermin
 Pavel
 Flavio
 Mylan
-Conan
 Jamier
 Nabil
 Kaito

@@ -1,6 +1,6 @@
 # Chinese boy names whose number is 4
 
-531 names, most common first where counts exist. Original script and meaning follow the name when known.
+530 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Dong 东
 Di 迪
@@ -456,7 +456,6 @@ Pengliang 鹏亮
 Changbin 昌斌
 Qinghu 庆虎
 Shengbing 胜兵
-Su 速
 Bangguo 邦国
 Binwen 斌文
 Dianchen 殿臣

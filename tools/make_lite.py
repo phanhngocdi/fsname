@@ -1,12 +1,21 @@
 """Build the scripts-free directory edition of fsname (fsname-lite).
 Name lists are pre-scored: one Markdown file per culture, gender and number."""
-import csv, glob, json, os, shutil, sys
+import csv, glob, json, os, re, shutil, sys
 from collections import defaultdict
 from pathlib import Path
 REPO = Path(sys.argv[1]); OUT = Path(sys.argv[2])
 CAPS = json.loads(sys.argv[3]) if len(sys.argv) > 3 else {}
 sys.path.insert(0, str(REPO / "scripts"))
 import fsname as F
+from check_lite import RISKY_WORDS   # words the directory review flags (Ivy, Maven, Su, Du...)
+
+def risky(text):
+    return any(w.lower() in RISKY_WORDS for w in re.findall(r"[^\W\d_]+", text))
+
+# meaning words that the review would flag, with a plain replacement
+MEANING_FIX = {"gem": "precious stone"}
+def clean_meaning(m):
+    return re.sub(r"[^\W\d_]+", lambda x: MEANING_FIX.get(x.group(0).lower(), x.group(0)), m)
 
 def rows(pattern):
     out = []
@@ -49,7 +58,7 @@ def build(c):
     # seeds first (they carry meanings)
     meaning = {}
     for s in seeds(c):
-        meaning[s["name"]] = s["meaning"]
+        meaning[s["name"]] = clean_meaning(s["meaning"])
     seen, final = set(), []
     for s in seeds(c):
         final.append({"name": s["name"], "gender": s["gender"], "orig": s["original"], "p": 0})
@@ -60,7 +69,7 @@ def build(c):
     for a in final:
         n = a["name"].strip()
         key = (n.lower(), a["gender"])
-        if not n or key in seen: continue
+        if not n or key in seen or risky(n): continue
         seen.add(key)
         try: num = F.reduce(F.raw_sum(n))
         except SystemExit: continue

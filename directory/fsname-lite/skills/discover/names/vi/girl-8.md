@@ -1,6 +1,6 @@
 # Vietnamese girl names whose number is 8
 
-175 names, most common first where counts exist. Original script and meaning follow the name when known.
+174 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Thảo — herb; filial
 Yến — swallow (bird)
@@ -128,7 +128,6 @@ Tâm Đan
 Tùy Anh
 Uyển Khanh
 Việt Trinh
-Vân Du
 Vân Linh
 Xuân Hương
 Xuân Liễu

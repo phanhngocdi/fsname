@@ -1,6 +1,6 @@
 # English boy names whose number is 6
 
-592 names, most common first where counts exist. Original script and meaning follow the name when known.
+591 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Michael
 Aiden
@@ -353,7 +353,6 @@ Shakur
 Nakoa
 Amere
 Geronimo
-Alias
 Humza
 Rylie
 Revan

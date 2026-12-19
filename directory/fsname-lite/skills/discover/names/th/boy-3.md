@@ -1,6 +1,6 @@
 # Thai boy names whose number is 3
 
-311 names, most common first where counts exist. Original script and meaning follow the name when known.
+312 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Anan อนันต์ — infinite
 Li หลี
@@ -313,3 +313,4 @@ Namatkan นมัสการ
 Noraphat นรภัทร
 Nawakhun นวคุณ
 Nawaphat นวพัฒน์
+Bannawit บรรณวิชญ์

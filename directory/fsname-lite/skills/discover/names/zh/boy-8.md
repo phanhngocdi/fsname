@@ -1,6 +1,6 @@
 # Chinese boy names whose number is 8
 
-599 names, most common first where counts exist. Original script and meaning follow the name when known.
+600 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Zhiwei 志伟 — great ambition
 Jianping 建平
@@ -601,3 +601,4 @@ Yongyu 永玉
 Huiyun 辉云
 Jiangfan 江帆
 Yuangui 远贵
+Quanrong 全荣

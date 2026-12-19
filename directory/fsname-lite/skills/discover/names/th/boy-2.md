@@ -1,6 +1,6 @@
 # Thai boy names whose number is 2
 
-323 names, most common first where counts exist. Original script and meaning follow the name when known.
+322 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Ti ตี๋
 It อิทธิ์
@@ -253,7 +253,6 @@ Aruedet อฤเดช
 Alangka อลังการ์
 Angkhan อังคาร
 Apdunlo อับดุลเลาะ
-Apk-ari อัปกอรีย์
 Atsanai อัศนัย
 Ubonsak อุบลศักดิ์
 Anothip อโนทิพย์

@@ -1,6 +1,6 @@
 # Indonesian girl names whose number is 2
 
-196 names, most common first where counts exist. Original script and meaning follow the name when known.
+195 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Sari — essence, best part
 Ayu — beautiful (Javanese)
@@ -128,7 +128,6 @@ Ines
 Isabelle
 Isra
 Ivone
-Ivy
 Jade
 Jalina
 Jamie

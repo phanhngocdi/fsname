@@ -1,6 +1,6 @@
 # Chinese boy names whose number is 7
 
-593 names, most common first where counts exist. Original script and meaning follow the name when known.
+592 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Ming 明 — bright
 Mingde 明德 — bright virtue
@@ -243,7 +243,6 @@ Jianghui 江辉
 Zuguang 祖光
 Kunpeng 坤鹏
 Wulin 武林
-Du 度
 Junyi 俊毅
 Qingjiang 清江
 Sijie 思杰

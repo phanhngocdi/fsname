@@ -1,6 +1,6 @@
 # Vietnamese boy names whose number is 9
 
-174 names, most common first where counts exist. Original script and meaning follow the name when known.
+173 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Bảo — treasure
 Huy — glory
@@ -116,7 +116,6 @@ Thiệu Bảo
 Thông Minh
 Thu Sinh
 Thượng Khang
-Thụy Du
 Thụy Vũ
 Tiến Ðức
 Trọng Hiếu

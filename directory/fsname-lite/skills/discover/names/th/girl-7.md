@@ -1,11 +1,10 @@
 # Thai girl names whose number is 7
 
-191 names, most common first where counts exist. Original script and meaning follow the name when known.
+190 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Kanya กัญญา — maiden, young woman
 Wanida วนิดา — woman, lady
 Ubon อุบล — lotus
-Ip อีฟ
 Um อุ๋ม
 Khoi คอย
 Chin จริญ

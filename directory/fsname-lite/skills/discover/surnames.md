@@ -1,6 +1,6 @@
 # Common surnames and their numbers
 
-Use this before working a surname out by hand. The culture column is a hint for guessing the family's culture: always confirm it with the person.
+Use this before working a surname out by hand. The culture column is a hint for guessing the family's culture: always confirm it with the person. Some short surnames are left out on purpose; work any surname that isn't here out letter by letter with `rules.md`.
 
 | Surname | Number | Usually |
 |---|---|---|
@@ -40,7 +40,6 @@ Use this before working a surname out by hand. The culture column is a hint for 
 | Đỗ | 1 | Vietnamese |
 | Đoàn | 7 | Vietnamese |
 | Dong | 4 | Chinese |
-| Du | 7 | Chinese |
 | Dương | 7 | Vietnamese |
 | Edwards | 2 | English |
 | Evans | 7 | English |
@@ -164,7 +163,6 @@ Use this before working a surname out by hand. The culture column is a hint for 
 | Smith | 6 | English |
 | Song | 1 | Chinese |
 | Stewart | 7 | English |
-| Su | 4 | Chinese |
 | Sumual | 6 | Indonesian |
 | Sun | 9 | Chinese |
 | Susanto | 1 | Indonesian |

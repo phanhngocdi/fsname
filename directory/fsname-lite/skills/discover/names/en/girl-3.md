@@ -1,6 +1,6 @@
 # English girl names whose number is 3
 
-737 names, most common first where counts exist. Original script and meaning follow the name when known.
+739 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Charlotte — free (feminine of Charles)
 Ella — light; other
@@ -739,3 +739,5 @@ Kaidance
 Rylann
 Mckaylee
 Deniyah
+Brinn
+Filomena

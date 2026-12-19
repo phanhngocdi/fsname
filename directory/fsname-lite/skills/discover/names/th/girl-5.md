@@ -1,6 +1,6 @@
 # Thai girl names whose number is 5
 
-183 names, most common first where counts exist. Original script and meaning follow the name when known.
+182 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Achara อัจฉรา — celestial nymph (apsara)
 Da ดา
@@ -81,7 +81,6 @@ Saiyut สายหยุด
 Sarika สาริกา
 Sunida สุนิดา
 Suwadi สุวดี
-Su-ari สุอารี
 Yotfon หยดฝน
 Oranit อรณิช
 Awapha อวภาส์

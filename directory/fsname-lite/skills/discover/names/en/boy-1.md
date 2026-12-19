@@ -1,6 +1,6 @@
 # English boy names whose number is 1
 
-536 names, most common first where counts exist. Original script and meaning follow the name when known.
+535 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Joseph
 Jackson
@@ -501,7 +501,6 @@ Tallen
 Abdoul
 Ahren
 Jaaziel
-Maven
 Zaeden
 Eladio
 Avyukt

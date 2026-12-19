@@ -1,6 +1,6 @@
 # Chinese boy names whose number is 1
 
-556 names, most common first where counts exist. Original script and meaning follow the name when known.
+557 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Wei 伟 — great
 Jianhua 建华
@@ -558,3 +558,4 @@ Keli 克利
 Xidong 喜东
 Zaiping 再平
 Richun 日春
+Tianhui 天辉

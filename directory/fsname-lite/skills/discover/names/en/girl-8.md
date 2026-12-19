@@ -1,6 +1,6 @@
 # English girl names whose number is 8
 
-727 names, most common first where counts exist. Original script and meaning follow the name when known.
+728 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Natalie
 Avery
@@ -729,3 +729,4 @@ Magda
 Malayia
 Belladonna
 Savvy
+Ndeye

@@ -1,6 +1,6 @@
 # Indonesian boy names whose number is 1
 
-176 names, most common first where counts exist. Original script and meaning follow the name when known.
+175 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Dani
 Andi
@@ -168,7 +168,6 @@ Ruy
 Soen Lok
 Sofian
 Sugito
-Su-jin
 Tirto
 Tomy
 Vio

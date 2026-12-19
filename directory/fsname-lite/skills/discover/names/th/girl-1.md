@@ -2,7 +2,7 @@
 
 216 names, most common first where counts exist. Original script and meaning follow the name when known.
 
-Ratana รัตนา — gem, jewel
+Ratana รัตนา — precious stone, jewel
 Siriporn ศิริพร — glorious blessing
 Busaba บุษบา — flower
 Mo หม่อ

@@ -1,6 +1,6 @@
 # Thai boy names whose number is 4
 
-329 names, most common first where counts exist. Original script and meaning follow the name when known.
+330 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 La หล้า
 Bon บอล
@@ -331,3 +331,4 @@ Nititham นิติธรรม
 Nimatohe นิมะตอเฮ
 Nukunkit นุกูลกิจ
 Nurutdin นูรุดดีน
+Bawonrat บวรรัตน์

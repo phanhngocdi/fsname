@@ -1,6 +1,6 @@
 # Thai boy names whose number is 5
 
-299 names, most common first where counts exist. Original script and meaning follow the name when known.
+301 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Somchai สมชาย — worthy man
 Da ดะ
@@ -301,3 +301,5 @@ Nonthawi นนทวี
 Nawakhom นวคม
 Nattikon นัฐติกรณ์
 Nithiwat นิธิวัฒน์
+Banchoet บรรเจิด
+Bawonkit บวรกิตติ์

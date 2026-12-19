@@ -1,6 +1,6 @@
 # Indonesian girl names whose number is 1
 
-171 names, most common first where counts exist. Original script and meaning follow the name when known.
+170 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Anggun — graceful, elegant
 Dian — candle, light
@@ -156,7 +156,6 @@ Rosalynn
 Santa
 Shari
 Sissy
-Su-jin
 Suzanne
 Tiya
 Tjiauw Tjiang

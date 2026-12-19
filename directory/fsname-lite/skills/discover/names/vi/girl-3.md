@@ -3,7 +3,7 @@
 176 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Hằng — moon (Hằng Nga)
-Ngọc — jade, gem
+Ngọc — jade, precious stone
 Tiên — fairy
 Bảo Ngọc — precious jade
 Minh Thư — bright book

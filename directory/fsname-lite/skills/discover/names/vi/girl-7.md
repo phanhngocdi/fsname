@@ -1,6 +1,6 @@
 # Vietnamese girl names whose number is 7
 
-184 names, most common first where counts exist. Original script and meaning follow the name when known.
+183 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Diệp — leaf
 Linh — spirit, quick-witted
@@ -164,7 +164,6 @@ Yến Thảo
 Đan Thanh
 Đông Trà
 Đơn Thuần
-Du
 Dương
 Hiếu
 Hiểu

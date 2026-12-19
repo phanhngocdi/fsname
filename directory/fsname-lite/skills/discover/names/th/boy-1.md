@@ -1,13 +1,12 @@
 # Thai boy names whose number is 1
 
-315 names, most common first where counts exist. Original script and meaning follow the name when known.
+312 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Kittisak กิตติศักดิ์ — fame and power
 A อาร์ต
 Tun ตุลย์
 Thi ที่
 Nin นิน
-Bun บุ้น
 Pat ปัถย์
 Rom รอม
 Rai ราย
@@ -189,7 +188,6 @@ Banleng บรรเลง
 Bunphat บุญพัฒน์
 Bunseng บุญเส็ง
 Bunlian บุญเหลียน
-Bun-uea บุญเอื้อ
 Budiman บุดีมัน
 Prichai ปริชัย
 Pawarut ปวรุตม์
@@ -236,7 +234,6 @@ Sirawat สิรวัฒน์
 Suepsit สืบสิทธิ์
 Suraden สุระเด่น
 Suwibun สุวิบูลย์
-Su-aini สุไอนี
 Adichat อดิชาติ
 Adikiat อดิเกียรติ
 Athikan อธิการ

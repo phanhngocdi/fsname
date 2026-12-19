@@ -1,6 +1,6 @@
 # Vietnamese boy names whose number is 3
 
-165 names, most common first where counts exist. Original script and meaning follow the name when known.
+164 names, most common first where counts exist. Original script and meaning follow the name when known.
 
 Phúc — blessing
 Long — dragon
@@ -8,7 +8,6 @@ Anh Khôi
 Anh Vũ
 Bá Kỳ
 Bá Phước
-Bách Du
 Bảo Long
 Bảo Sơn
 Bình An
@@ -154,7 +153,7 @@ Luân
 Luận
 Lộc
 Nghĩa
-Ngọc — jade, gem
+Ngọc — jade, precious stone
 Phục
 Phụng
 Sơn
