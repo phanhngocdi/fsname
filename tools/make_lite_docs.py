@@ -61,13 +61,8 @@ lines = ["# Common surnames and their numbers", "",
 for s in sorted(c for c in cult if c not in RISKY_WORDS):
     disp = VI_DISPLAY.get(s, s.capitalize())
     lines.append(f"| {disp} | {F.reduce(F.raw_sum(s))} | {', '.join(cult[s])} |")
-# The directory review flagged these tables twice ("shell command, variable, or
-# character code") without naming a word, so the lite edition ships without them:
-# Claude works any surname out letter by letter with rules.md instead.
-WRITE_SURNAMES = False
-if WRITE_SURNAMES:
-    (OUT / "skills/discover/surnames.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    (OUT / "skills/score/surnames.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+(OUT / "skills/discover/surnames.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+(OUT / "skills/score/surnames.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 # meanings
 m = json.loads((REPO / "data/meanings_vi.json").read_text(encoding="utf-8"))

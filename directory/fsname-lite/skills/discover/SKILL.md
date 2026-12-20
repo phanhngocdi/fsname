@@ -6,6 +6,7 @@ allowed-tools: Read, Grep, Glob
 ---
 Files in this skill's folder:
 - `rules.md`: the letter table, the reduce rule, and the table of which given-name number hits each target.
+- `surnames.md`: common surnames with their number and the culture they usually belong to.
 - `meanings.md`: what each number 1-9 means.
 - `names/<culture>/<girl|boy>-<n>.md`: given names already scored. Each file holds only names whose number is n. Cultures: `en` English, `zh` Chinese (pinyin + characters), `vi` Vietnamese, `th` Thai (Latin spelling + Thai script), `id` Indonesian.
 
@@ -15,11 +16,11 @@ Questions: use AskUserQuestion when it's available. Where it isn't (Claude chat 
 Everything except the given name is fixed and drives the result, so settle it first.
 - Ask for the family name if it's missing. Ask whether a fixed middle name will be used (Vietnamese tên đệm such as Thị or Ngọc; or none). For Indonesian families that add bin/binti + the father's name on documents, ask whether it counts.
 - Chinese: the surname must be in the same spelling as the given names (pinyin, Hán-Việt, or Hokkien/Cantonese such as Tan, Lim, Wong).
-- Work out the fixed part's number letter by letter with `rules.md`, showing the working.
+- Work out the fixed part's number: look the surname up in `surnames.md`, and work out anything else letter by letter with `rules.md`, showing the working.
 
 ## 2. Guess the culture, then confirm it (always its own question)
 Skip this only if the request already names the culture.
-1. Guess from what you know, never from the person's appearance or anything not said: which culture the surname is most common in; the script or accents they type (Vietnamese marks such as ơ ư đ ạ ả; Chinese characters; Thai script); a long Thai-style surname (such as -wong, -sakul, -chai, -porn); bin/binti; the language they write in; and the country they mention living in.
+1. Guess from what you know, never from the person's appearance or anything not said: the culture column in `surnames.md`; the script or accents they type (Vietnamese marks such as ơ ư đ ạ ả; Chinese characters; Thai script); a long Thai-style surname (such as -wong, -sakul, -chai, -porn); bin/binti; the language they write in; and the country they mention living in.
 2. Ask ONE question on its own, header "Culture": "This looks like a <culture> name because <reasons in plain words>. Is that right?" Options: your best guess (marked Recommended only if the signals clearly agree), "<best guess> + English (works in both)" when they live in an English-speaking country, a second guess if there is one, and Other. If the signals are weak, say "I'm not sure" and recommend nothing.
 3. Only after the answer, go on.
 
