@@ -39,7 +39,7 @@ The plugin sends nothing anywhere and stores nothing. Names you type stay in you
 
 ## Limits
 
-Name numerology is a tradition for reflection, not a prediction. Thai numerology traditionally uses Thai letter values and the birth weekday, which this plugin does not apply. Chinese lists show one choice of characters per pinyin spelling. A few names and short surnames that look like computer terms are left out; Claude can still score them letter by letter.
+Name numerology is a tradition for reflection, not a prediction. Thai numerology traditionally uses Thai letter values and the birth weekday, which this plugin does not apply. Chinese lists show one choice of characters per pinyin spelling. A few names that look like computer terms are left out; Claude can still score them letter by letter.
 
 ## Licence
 
